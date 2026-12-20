@@ -41,16 +41,18 @@ Campus Lost & Found System allows users to record lost or found items, search fo
 CampusLostFound/
 │
 └── src/
-    ├── main/
-    │   └── Main.java
-    ├── model/
-    │   ├── Item.java
-    │   ├── LostItem.java
-    │   └── FoundItem.java
-    ├── service/
-    │   └── ItemService.java
-    └── ui/
-        └── LostFoundGUI.java
+|   ├── main/
+|   │   └── Main.java
+|   ├── model/
+|   │   ├── Item.java
+|   │   ├── LostItem.java
+|   │   └── FoundItem.java
+|   ├── service/
+|   │   └── ItemService.java
+|    └── ui/
+|        └── LostFoundGUI.java
+└── run.bat
+
 ```
 
 ## Sample Item Records
